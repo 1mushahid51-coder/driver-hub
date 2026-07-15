@@ -1,0 +1,5 @@
+{
+  "name": "Driver Hub - Cab Bookings",
+  "description": "An application for drivers to view and accept available cab bookings. This app provides a centralized platform for managing duty assignments, similar to popular ride-sharing services.",
+  "requestFramePermissions": []
+}
